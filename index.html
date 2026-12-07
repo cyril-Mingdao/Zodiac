@@ -1672,7 +1672,7 @@ d.addEventListener('fullscreenchange',fsc);d.addEventListener('webkitfullscreenc
 /* 下載鈕：A3 直式海報 PDF（教室布置用）。Chrome／Edge 電腦版開「另存新檔」視窗並預設在桌面；
    其他瀏覽器（或嵌在 Google Sites 裡）改用一般下載，存到瀏覽器的下載資料夾。 */
 (() => {
-  const NAME = '詹宗龍-十二生相A3.pdf', SRC = 'zodiac-A3.pdf?v=6323da83';
+  const NAME = '詹宗龍-十二生相A3.pdf', SRC = 'zodiac-A3.pdf?v=46a3870d';
   const plain = () => { const a = document.createElement('a'); a.href = SRC; a.download = NAME; document.body.appendChild(a); a.click(); a.remove(); };
   document.getElementById('tdl').addEventListener('click', async e => {
     e.stopPropagation();
